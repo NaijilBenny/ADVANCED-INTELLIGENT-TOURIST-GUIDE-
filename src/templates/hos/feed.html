@@ -1,0 +1,24 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table class="table table-dark table-hover">
+    <tr>
+      <th>#</th>
+      <th>username</th>
+      <th>feedback</th>
+      <th>date</th>
+    </tr>
+    <tr>
+      {% for i in val %}
+      <td>{{ loop.index }}</td>
+      <td>{{i['fname']}} {{i['name']}}</td>
+      <td>{{i['feedback']}}</td>
+      <td>{{i['date']}}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</form>
+</body>
+{% endblock %}

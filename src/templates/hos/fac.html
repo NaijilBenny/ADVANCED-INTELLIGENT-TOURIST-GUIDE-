@@ -1,0 +1,34 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table class="table table-dark table-hover">
+    <tr>
+      <th>#</th>
+      <th>FACILITY</th>
+      <th>IMAGE</th>
+      <th>DETAILS</th>
+      <th ></th>
+      <th ></th>
+    </tr>
+    {% for i in val %}
+    <tr>
+      <td>{{ loop.index }}</td>
+      <td>&nbsp;{{i['fecility']}}</td>
+      <td >&nbsp;<img height="100px" width="100px" src="static/facility/{{i['image']}}"/></td>
+      <td >&nbsp;{{i['details']}}</td>
+      <td> <a class="btn btn-success" href="/editfac?id={{i['f_id']}}#about">EDIT </a></td>
+      <td> <a class="btn btn-danger" href="delete_facilities?id={{i['f_id']}}">DELETE</a></td>
+    </tr>
+    {% endfor%}
+    
+    <tr>
+      <td colspan="6"><div align="center">
+        <a class="btn btn-primary" href="/addfac#about">ADD</a></div></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}
+

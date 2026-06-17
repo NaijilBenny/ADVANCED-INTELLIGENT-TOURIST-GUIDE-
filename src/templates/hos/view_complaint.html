@@ -1,0 +1,27 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table class="table table-dark table-hover">
+    <tr>
+      <th>#</th>
+      <th>COMPLAINT</th>
+      <th>DATE</th>
+      <th>REPLY</th>
+    </tr>
+  {% for i in data %}
+      <tr>
+        <td>{{ loop.index }}</td>
+      <td>{{ i['complaint'] }}</td>
+      <td>{{ i['date'] }}</td>
+      <td>{{ i['reply'] }}</td>
+    </tr>
+    {% endfor %}
+    <tr>
+      <td colspan="4"><div align="center"><a href="/complaint#about">ADD NEW</a></div></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}

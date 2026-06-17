@@ -1,0 +1,29 @@
+{% extends 'admin/admin_index.html' %}
+{% block body %}
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table class="table table-dark table-hover">
+    <tr>
+      <th>#</th>
+      <th>Name</th>
+      <th>Address</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>&nbsp;</th>
+      <th>&nbsp;</th>
+    </tr>
+  {% for i in data %}
+      <tr>
+        <td>{{ loop.index }}</td>
+      <td>{{ i['name'] }}</td>
+      <td>{{ i['place'] }}<br>{{ i['post'] }}<br>{{ i['pin'] }}</td>
+      <td>{{ i['contact'] }}</td>
+      <td>{{ i['email'] }}</td>
+      <td><a class="btn btn-success" href="/accept_hos?id={{ i['hl_id'] }}">ACCEPT</a></td>
+      <td><a class="btn btn-danger" href="/reject_hos?id={{ i['hl_id'] }}">REJECT</a></td>
+    </tr>
+    {% endfor %}
+  </table>
+</form>
+</body>
+{% endblock %}

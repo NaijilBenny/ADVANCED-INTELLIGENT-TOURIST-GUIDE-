@@ -1,0 +1,40 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action=" ">
+  <table class="table table-dark table-hover">
+    <!--<tr>-->
+      <!--<th >PLACE</th>-->
+      <!--<td colspan="3">-->
+        <!--<select class="form-control" name="select">-->
+          <!--{% for i in val %}-->
+          <!--<option value="{{i['place_id']}}">{{i['name']}}</option>-->
+          <!--{% endfor %}-->
+        <!--</select>-->
+      <!--</td>-->
+      <!--<td>-->
+        <!--<input class=" btn btn-success" type="submit" name="Submit" value="Submit" />-->
+      <!--</td>-->
+    <!--</tr>-->
+    <tr>
+      <th>#</th>
+      <th>User</th>
+      <th>Rating</th>
+      <th>Date</th>
+      <th>Review</th>
+    </tr>
+        {% for i in val1 %}
+
+    <tr>
+      <td>&nbsp;{{i['#']}}</td>
+      <td>{{i['fname']}} {{i['lname']}}</td>
+      <td>{{i['rating']}}</td>
+      <td>{{i['date']}}</td>
+      <td>&nbsp;{{i['review']}}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</form>
+</body>
+{% endblock %}

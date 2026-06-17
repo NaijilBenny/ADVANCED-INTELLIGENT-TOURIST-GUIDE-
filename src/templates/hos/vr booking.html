@@ -1,0 +1,34 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="">
+  <table class="table table-dark table-hover">
+    <tr>
+      <th>#</th>
+      <th>User</th>
+      <th >Booking Date</th>
+      <th >DATE </th>
+      <th >NUMBER OF DAYS</th>
+      <th colspan="2">STATUS</th>
+    </tr>
+    <tr>
+       {% for i in data %}
+      <td>{{ loop.index }}</td>
+      <td>{{i['fname']}} {{i['name']}}</td>
+      <td>{{i['booking_date']}}</td>
+      <td>{{i['date']}}</td>
+      <td>{{i['no.days']}}</td>
+      {% if i['status']=='pending' %}
+      <td><a class="btn btn-success" href="/accept_b?id={{ i['b_id'] }}">ACCEPT</a></td>
+      <td><a class="btn btn-danger" href="/reject_b?id={{ i['b_id'] }}">REJECT</a></td>
+      {% else %}
+      <td colspan="2" align="center">{{i['status']}}</td>
+      {% endif %}
+    </tr>
+    {% endfor %}
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}

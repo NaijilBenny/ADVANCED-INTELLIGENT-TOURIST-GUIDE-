@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="@drawable/aa"
+
+    android:orientation="vertical"
+    tools:context=".user_home">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button8"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Search Place"
+            android:textColor="#030920"
+            app:backgroundTint="#C5BFC5" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button10"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Add Place"
+            app:backgroundTint="#C5BFC5" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button11"
+            android:layout_width="200dp"
+            app:backgroundTint="#C5BFC5"
+            android:layout_height="wrap_content"
+            android:text="Send Feedback" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button12"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Complaint"
+            app:backgroundTint="#C5BFC5"/>
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button18"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            app:backgroundTint="#C5BFC5"
+
+            android:text="Send rating" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:backgroundTint="#C5BFC5"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button19"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            app:backgroundTint="#C5BFC5"
+            android:text="Send rating to hospitality" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button20"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            app:backgroundTint="#C5BFC5"
+            android:text="View Hospitality" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button21"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            app:backgroundTint="#C5BFC5"
+            android:text="View booking status" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/button14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:backgroundTint="#4A444A"
+            android:text="Logout" />
+    </TableRow>
+
+</LinearLayout>

@@ -1,0 +1,17 @@
+{% extends 'hos/hospitality_index.html' %}
+{% block body %}
+
+<body>
+<form id="form1" name="form1" method="post" action="/send_complaint">
+  <table class="table table-hover">
+    <tr>
+      <td>COMPLAINT</td>
+      <td><input class="form-control" required="" type="text" name="textfield" /></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><input class="btn btn-primary" type="submit" name="Submit" value="SEND" /></td>
+    </tr>
+  </table>
+</form>
+</body>
+{% endblock %}
